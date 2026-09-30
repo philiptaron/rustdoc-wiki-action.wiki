@@ -1,6 +1,7 @@
 # `rustdoc_wiki::external`
 
-URLs for items that are not documented on the wiki: the standard library and dependencies.
+URLs for items that are not documented on the wiki: the standard library, and dependencies,
+which are linked on [docs.rs](https://docs.rs).
 
 ## Functions
 
@@ -10,7 +11,7 @@ URLs for items that are not documented on the wiki: the standard library and dep
 pub fn url(krate: &rustdoc_types::Crate, id: rustdoc_types::Id, written: &str) -> Option<String>
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/external.rs#L48-L139)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/external.rs#L50-L144)
 
 A URL for `id`, which is not in the crate being documented, or `None` if we cannot build one.
 

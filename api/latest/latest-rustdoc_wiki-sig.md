@@ -13,7 +13,7 @@ as the author wrote them (`Path::path`), so `Vec<u8>` stays `Vec<u8>`.
 pub fn attributes(attrs: &[rustdoc_types::Attribute]) -> Vec<String>
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/sig.rs#L416-L454)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/sig.rs#L416-L454)
 
 Attributes that are worth showing above a signature, as source text.
 
@@ -23,7 +23,7 @@ Attributes that are worth showing above a signature, as source text.
 pub fn bounds(bs: &[rustdoc_types::GenericBound]) -> String
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/sig.rs#L190-L192)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/sig.rs#L190-L192)
 
 ### fn `function`
 
@@ -31,7 +31,7 @@ pub fn bounds(bs: &[rustdoc_types::GenericBound]) -> String
 pub fn function(name: &str, vis: &str, f: &rustdoc_types::Function) -> String
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/sig.rs#L388-L413)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/sig.rs#L388-L413)
 
 A function signature without a body or trailing `;`.
 
@@ -41,7 +41,7 @@ A function signature without a body or trailing `;`.
 pub fn generic_args(a: &rustdoc_types::GenericArgs) -> String
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/sig.rs#L137-L158)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/sig.rs#L137-L158)
 
 ### fn `generics_decl`
 
@@ -49,7 +49,7 @@ pub fn generic_args(a: &rustdoc_types::GenericArgs) -> String
 pub fn generics_decl(g: &rustdoc_types::Generics) -> String
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/sig.rs#L220-L269)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/sig.rs#L220-L269)
 
 `<'a, T: Bound = Default, const N: usize>`, or nothing. Compiler-introduced parameters (from
 `impl Trait` in argument position) are left out because they do not appear in the source.
@@ -60,7 +60,7 @@ pub fn generics_decl(g: &rustdoc_types::Generics) -> String
 pub fn path(p: &rustdoc_types::Path) -> String
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/sig.rs#L83-L94)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/sig.rs#L83-L94)
 
 ### fn `ty`
 
@@ -68,7 +68,7 @@ pub fn path(p: &rustdoc_types::Path) -> String
 pub fn ty(t: &rustdoc_types::Type) -> String
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/sig.rs#L20-L70)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/sig.rs#L20-L70)
 
 ### fn `visibility`
 
@@ -76,7 +76,7 @@ pub fn ty(t: &rustdoc_types::Type) -> String
 pub fn visibility(v: &rustdoc_types::Visibility) -> String
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/sig.rs#L314-L325)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/sig.rs#L314-L325)
 
 ### fn `where_block`
 
@@ -84,7 +84,7 @@ pub fn visibility(v: &rustdoc_types::Visibility) -> String
 pub fn where_block(g: &rustdoc_types::Generics) -> String
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/sig.rs#L293-L302)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/sig.rs#L293-L302)
 
 `\nwhere\n    A,\n    B,` or nothing.
 
@@ -94,7 +94,7 @@ pub fn where_block(g: &rustdoc_types::Generics) -> String
 pub fn where_inline(g: &rustdoc_types::Generics) -> String
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/sig.rs#L305-L312)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/sig.rs#L305-L312)
 
 ` where A, B` on one line, or nothing.
 
@@ -104,4 +104,4 @@ pub fn where_inline(g: &rustdoc_types::Generics) -> String
 pub fn where_predicates(g: &rustdoc_types::Generics) -> Vec<String>
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/sig.rs#L271-L290)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/sig.rs#L271-L290)

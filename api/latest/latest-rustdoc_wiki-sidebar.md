@@ -1,6 +1,6 @@
 # `rustdoc_wiki::sidebar`
 
-The managed region of the wiki's `_Sidebar.md`.
+The managed region of the wiki's [`_Sidebar.md`](https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki).
 
 We own only what is between [`BEGIN`](latest-rustdoc_wiki-sidebar#const-begin) and [`END`](latest-rustdoc_wiki-sidebar#const-end); anything else in the sidebar is the
 user's. The contents are derived from the page names in the wiki, so no state is stored.
@@ -13,7 +13,7 @@ user's. The contents are derived from the page names in the wiki, so no state is
 pub fn apply(existing: Option<&str>, block: &str) -> anyhow::Result<String>
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/sidebar.rs#L143-L161)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/sidebar.rs#L145-L163)
 
 Puts `block` into the existing sidebar, replacing a previous managed region if there is one.
 
@@ -23,7 +23,7 @@ Puts `block` into the existing sidebar, replacing a previous managed region if t
 pub fn block(versions: &Versions) -> String
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/sidebar.rs#L98-L140)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/sidebar.rs#L100-L142)
 
 The sidebar block, markers included. Empty if the wiki has no generated pages.
 
@@ -33,7 +33,7 @@ The sidebar block, markers included. Empty if the wiki has no generated pages.
 pub fn ordered(versions: &Versions) -> Vec<&String>
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/sidebar.rs#L48-L52)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/sidebar.rs#L50-L54)
 
 Versions in display order.
 
@@ -45,7 +45,7 @@ Versions in display order.
 pub type Versions = std::collections::BTreeMap<String, Vec<String>>;
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/sidebar.rs#L21)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/sidebar.rs#L23)
 
 Page names (without `.md`) per version, as found in the wiki.
 
@@ -57,7 +57,7 @@ Page names (without `.md`) per version, as found in the wiki.
 pub const BEGIN: &str = "<!-- rustdoc-wiki:begin -->";
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/sidebar.rs#L11)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/sidebar.rs#L13)
 
 ### const `END`
 
@@ -65,4 +65,4 @@ pub const BEGIN: &str = "<!-- rustdoc-wiki:begin -->";
 pub const END: &str = "<!-- rustdoc-wiki:end -->";
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/sidebar.rs#L12)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/sidebar.rs#L14)

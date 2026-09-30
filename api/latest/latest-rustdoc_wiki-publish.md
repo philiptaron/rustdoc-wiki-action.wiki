@@ -2,8 +2,8 @@
 
 Publishes rendered pages to the wiki's git repository.
 
-The wiki is a plain git repo. We clone it, replace the directory we own, refresh the sidebar's
-managed region, and push. See DESIGN.md, "Ownership rules".
+The wiki is a plain git repo. We clone it, replace the directory we own, refresh the
+[`sidebar`](latest-rustdoc_wiki-sidebar)'s managed region, and push. See [DESIGN.md, "Ownership rules"](https://github.com/philiptaron/rustdoc-wiki-action/blob/HEAD/DESIGN.md#ownership-rules).
 
 ## Structs
 
@@ -21,7 +21,7 @@ pub struct Publish<'a> {
 }
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/publish.rs#L19-L32)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/publish.rs#L21-L34)
 
 **Fields**
 
@@ -69,7 +69,7 @@ pub enum Outcome {
 }
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/publish.rs#L35-L45)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/publish.rs#L37-L47)
 
 **Variants**
 
@@ -110,4 +110,4 @@ pub enum Outcome {
 pub fn publish(p: &Publish<'_>) -> anyhow::Result<Outcome>
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/publish.rs#L47-L100)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/publish.rs#L49-L102)

@@ -3,7 +3,8 @@
 Page names and heading anchors.
 
 GitHub identifies a wiki page by its file basename alone and derives heading anchors from the
-heading text (see DESIGN.md, "Wiki behavior"). Every rule that affects a link target lives here.
+heading text (see [DESIGN.md, "Wiki behavior"](https://github.com/philiptaron/rustdoc-wiki-action/blob/HEAD/DESIGN.md#wiki-behavior-verified)). Every rule that affects a link
+target lives here.
 
 ## Structs
 
@@ -15,7 +16,7 @@ pub struct Slugger {
 }
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/names.rs#L28-L30)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/names.rs#L31-L33)
 
 Assigns anchors to the headings of one page, in document order, the way GitHub does:
 a repeated slug gets `-1`, `-2`, ... appended.
@@ -28,7 +29,7 @@ impl Slugger {
 }
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/names.rs#L33-L46)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/names.rs#L36-L49)
 
 **Trait implementations**
 
@@ -57,7 +58,7 @@ impl Slugger {
 pub fn page_basename(version: &str, module_path: &[String]) -> String
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/names.rs#L70-L77)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/names.rs#L73-L80)
 
 The wiki page name for a module: `<version>-<crate>-<mod>-<submod>`.
 
@@ -71,7 +72,7 @@ unambiguously once the version is known.
 pub fn slug(text: &str) -> String
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/names.rs#L14-L23)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/names.rs#L17-L26)
 
 The anchor GitHub gives a heading whose text content is `text`, before de-duplication.
 
@@ -84,6 +85,6 @@ Verified against GitHub's wiki renderer: `Bar::new` gives `barnew`, `Foo<T>` giv
 pub fn validate_version(version: &str) -> anyhow::Result<()>
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/names.rs#L50-L63)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/names.rs#L53-L66)
 
 Checks that `version` can be embedded in a page name and used as a directory name.

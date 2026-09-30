@@ -1,9 +1,10 @@
 # `rustdoc_wiki::build`
 
-Builds rustdoc JSON for the crates to document.
+Builds [rustdoc JSON](https://doc.rust-lang.org/nightly/rustdoc/unstable-features.html#-w--output-format-output-format) for the crates to document.
 
 Which crates, and with which features, comes from `cargo metadata` and each crate's
-`[package.metadata.docs.rs]`, so a crate documents itself the way it does on docs.rs.
+[`[package.metadata.docs.rs]`](https://docs.rs/about/metadata), so a crate documents itself the way it does
+on docs.rs.
 
 ## Structs
 
@@ -18,7 +19,7 @@ pub struct Build<'a> {
 }
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/build.rs#L14-L23)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/build.rs#L18-L27)
 
 **Fields**
 
@@ -56,7 +57,7 @@ pub struct Build<'a> {
 pub fn build(b: &Build<'_>) -> anyhow::Result<Vec<std::path::PathBuf>>
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/build.rs#L176-L217)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/build.rs#L180-L221)
 
 Builds rustdoc JSON, returning the path of one file per crate.
 
@@ -66,7 +67,7 @@ Builds rustdoc JSON, returning the path of one file per crate.
 pub fn find_json(target_dir: &std::path::Path, lib_name: &str) -> Option<std::path::PathBuf>
 ```
 
-[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/2255046c8a3127e10d848b2fd0e545f3613ed3ec/src/build.rs#L162-L173)
+[source](https://github.com/philiptaron/rustdoc-wiki-action/blob/f274e9b6589e9a015a6b19812ddcc340b9b46791/src/build.rs#L166-L177)
 
 Where `cargo rustdoc` wrote `<lib_name>.json` below `target_dir`.
 
